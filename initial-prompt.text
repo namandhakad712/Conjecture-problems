@@ -1,0 +1,11 @@
+Continue solving Clark Kimberling's Problem 13: "All the Positive Integers and Also All the Integers?" ($100 prize, 4 conjectures at $25 each).
+
+Sequences A131388 (a) and A131389 (d) are self-generating by this algorithm:
+- a(1)=1, d(1)=0
+- Step 1: try greatest negative h not used yet where x+h not used in a (and x>0)
+- Step 2: else least positive h not used yet where x+h not used in a
+
+Conjectures: (1) a covers all positive ints, (2) d covers all ints, (3) no 4+ consecutive same-sign d, (4) same for negatives.
+
+Project at E:\naman\Documents\Cursor AI\Kimberling-Sequence\
+Read index.md, mathematical-constraints.md, system-prompt.md, then check search/ and experiments/ for current progress. Python at C:\Users\naman\AppData\Roaming\uv\python\cpython-3.13.5-windows-x86_64-none\python.exe
