@@ -14,7 +14,7 @@ By Kummer's theorem: n passes iff its base-3 digits are only {0,1}, base-5 digit
 
 ## Execution History
 
-*   (No experiments yet)
+*   **exp_001** — Base-3 enumeration search up to k=15 (n≈14M). Found 13 terms matching OEIS A030979 exactly. [Details](experiments/exp_001_base3_enumeration.md)
 
 ## Document Pool Registry
 *   search/ - All search scripts

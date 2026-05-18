@@ -1,4 +1,4 @@
-# Graham's Coprime Problem — Erdős #376 ($1000 Prize)
+# Graham's Coprime Problem — Erdős #376
 
 **Are there infinitely many n such that C(2n, n) is coprime to 105?**
 
